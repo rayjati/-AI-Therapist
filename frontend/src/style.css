@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Anda tetap bisa menambahkan kustomisasi di bawahnya */
+body {
+  @apply bg-slate-950 text-slate-50 antialiased;
+}
